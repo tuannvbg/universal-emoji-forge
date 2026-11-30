@@ -17,7 +17,7 @@
     </a>
 </p>
 </div>
-### Hệ Thống Phục Chế Emoji Đa Hãng, Nâng Cấp Quang Học Unicode 18.0+ & Đóng Gói Theme Di Động
+### Nâng cấp Emoji hỗ trợ nhiều hãng như Apple/Google/Samsung/Joypixels Công cụ nâng cấp emoji đến Unicode 18.0+ & Tiện ích tạo chủ đề cho Điện thoại 🚀🔥
 
 **🌐 Language / Ngôn ngữ / 语言 / Язык:**  
 [🇺🇸 English](README.md) | 🇻🇳 **Tiếng Việt** | [🇨🇳 中文 (Chinese)](README.zh.md) | [🇷🇺 Русский (Russian)](README.ru.md)
