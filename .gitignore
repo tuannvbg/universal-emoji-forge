@@ -1,0 +1,35 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Build caches & temporary folders
+.sbix2cbdt_cache/
+.sbix_cache/
+honor_emoji_*/
+_tmp_*.ttf
+*.tmp
+*.bak
+
+# Large binary font & theme artifacts (keep source scripts, vendor_symbols & docs clean)
+*.ttf
+*.ttc
+*.otf
+*.hwt
+*.zip
+
+# OS & IDE metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+# Vendor auto-downloaded caches (keep core vendor_symbols/apple/2640,2642,2695)
+vendor_symbols/*/*
+!vendor_symbols/apple/
+!vendor_symbols/apple/2640.png
+!vendor_symbols/apple/2642.png
+!vendor_symbols/apple/2695.png
