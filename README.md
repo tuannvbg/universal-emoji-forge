@@ -1,6 +1,22 @@
 <div align="center">
 
 # 🎨 Universal Emoji Forge
+<div align="center">
+  <p>
+    <a href="https://github.com/tuannvbg/universal-emoji-forge/releases">
+      <img src="https://img.shields.io/github/downloads/tuannvbg/universal-emoji-forge/total?label=Downloads&style=flat" alt="Downloads"/>
+    </a>
+    <a href="https://github.com/tuannvbg/universal-emoji-forge/stargazers">
+      <img src="https://img.shields.io/github/stars/tuannvbg/universal-emoji-forge?color=green&label=Stars&style=flat" alt="Stars"/>
+    </a>
+    <a href="https://github.com/tuannvbg/universal-emoji-forge/subscription">
+      <img src="https://img.shields.io/github/watchers/tuannvbg/universal-emoji-forge?color=green&label=Watchers&style=flat" alt="Watchers"/>
+    </a>
+    <a href="https://github.com/tuannvbg/universal-emoji-forge/forks">
+      <img src="https://img.shields.io/github/forks/tuannvbg/universal-emoji-forge?label=Forks&style=flat-square" alt="Forks"/>
+    </a>
+</p>
+</div>
 ### Cross-Vendor Emoji Restoration, Unicode 18.0+ Optical Upgrader & Mobile Theme Packager
 
 **🌐 Language / Ngôn ngữ / 语言 / Язык:**  
@@ -29,22 +45,7 @@ Converts community-packaged `.ttc`/`.ttf` `sbix` emoji ports (**Google Noto 3D**
 ![Universal Emoji Forge Poster](assets/noto3d_full_poster.png)
 
 </div>
-<div align="center">
-  <p>
-    <a href="https://github.com/tuannvbg/universal-emoji-forge/releases">
-      <img src="https://img.shields.io/github/downloads/tuannvbg/universal-emoji-forge/total?label=Downloads&style=flat" alt="Downloads"/>
-    </a>
-    <a href="https://github.com/tuannvbg/universal-emoji-forge/stargazers">
-      <img src="https://img.shields.io/github/stars/tuannvbg/universal-emoji-forge?color=green&label=Stars&style=flat" alt="Stars"/>
-    </a>
-    <a href="https://github.com/tuannvbg/universal-emoji-forge/subscription">
-      <img src="https://img.shields.io/github/watchers/tuannvbg/universal-emoji-forge?color=green&label=Watchers&style=flat" alt="Watchers"/>
-    </a>
-    <a href="https://github.com/tuannvbg/universal-emoji-forge/forks">
-      <img src="https://img.shields.io/github/forks/tuannvbg/universal-emoji-forge?label=Forks&style=flat-square" alt="Forks"/>
-    </a>
-</p>
-</div>
+
 | 🖥️ Windows 11 Notepad (Emoji 1.0 – 18.0+) | 📱 Honor MagicOS Vikey Keyboard (`.hwt` Rootless) |
 | :---: | :---: |
 | ![Windows 11 Showcase](assets/win11_notepad_u18.png) | ![Mobile Vikey Showcase](assets/mobile_vikey_u18.png) |
