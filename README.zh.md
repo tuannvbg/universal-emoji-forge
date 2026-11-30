@@ -1,6 +1,22 @@
 <div align="center">
 
 # 🎨 Universal Emoji Forge
+<div align="center">
+  <p>
+    <a href="https://github.com/tuannvbg/universal-emoji-forge/releases">
+      <img src="https://img.shields.io/github/downloads/tuannvbg/universal-emoji-forge/total?label=Downloads&style=flat" alt="Downloads"/>
+    </a>
+    <a href="https://github.com/tuannvbg/universal-emoji-forge/stargazers">
+      <img src="https://img.shields.io/github/stars/tuannvbg/universal-emoji-forge?color=green&label=Stars&style=flat" alt="Stars"/>
+    </a>
+    <a href="https://github.com/tuannvbg/universal-emoji-forge/subscription">
+      <img src="https://img.shields.io/github/watchers/tuannvbg/universal-emoji-forge?color=green&label=Watchers&style=flat" alt="Watchers"/>
+    </a>
+    <a href="https://github.com/tuannvbg/universal-emoji-forge/forks">
+      <img src="https://img.shields.io/github/forks/tuannvbg/universal-emoji-forge?label=Forks&style=flat-square" alt="Forks"/>
+    </a>
+</p>
+</div>
 ### 全品牌表情字体修复、Unicode 18.0+ 光学定制升级与移动端主题打包引擎
 
 **🌐 Language / Ngôn ngữ / 语言 / Язык:**  
