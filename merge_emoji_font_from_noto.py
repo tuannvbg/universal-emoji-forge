@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 ================================================================================
- merge_emoji_font_from_noto.py (Part 1/4)
+ merge_emoji_font_from_noto.py
  Universal Multi-Vendor Emoji Version Upgrader (U13.0 -> U18.0 / U19.0+)
 --------------------------------------------------------------------------------
  Idea & Debug : tuannvbg (https://github.com)
@@ -135,6 +135,7 @@ I18N = {
         "up_to_date": "✅ Target font is already at latest Emoji {ver}! No patch needed.",
         "new_cps": "🎯 Missing Base Emojis : {n} ({list})",
         "new_seqs": "🔗 Missing ZWJ/GSUB    : {n} sequences",
+        "budget": "🛡️  Glyph Budget     : {total}/65535 | Recycled COLR slots: {used} | Free for U19+: {free}",
         "injected": "✨ Injected Bitmaps    : +{n} (aligned to {v} metrics)",
         "save": "💾 Saving Upgraded Font: {file}",
         "done": "✅ DONE! {sec:.2f}s | {mb:.2f} MB",
@@ -155,6 +156,7 @@ I18N = {
         "up_to_date": "✅ Font đích đã đạt bản mới nhất (Emoji {ver})! Không cần vá thêm.",
         "new_cps": "🎯 Mã Emoji mới thiếu: {n} ({list})",
         "new_seqs": "🔗 Chuỗi ZWJ/GSUB mới: {n} quy tắc",
+        "budget": "🛡️  Ngân sách Glyph  : {total}/65535 | Đã tái chế COLR: {used} | Dư cho U19+: {free}",
         "injected": "✨ Đã cấy thêm ảnh    : +{n} bitmap (khóa chuẩn thước {v})",
         "save": "💾 Đang lưu font mới : {file}",
         "done": "✅ HOÀN TẤT! {sec:.2f}s | {mb:.2f} MB",
@@ -175,6 +177,7 @@ I18N = {
         "up_to_date": "✅ 目标字体已是最新 Emoji {ver} 版本，无需修补！",
         "new_cps": "🎯 缺失基础表情 : {n} ({list})",
         "new_seqs": "🔗 缺失 ZWJ/GSUB: {n} 条序列",
+        "budget": "🛡️  字形预算审计     : {total}/65535 | 已回收 COLR 槽位: {used} | U19+ 剩余可用: {free}",
         "injected": "✨ 已注入位图   : +{n} (已对齐 {v} 几何参数)",
         "save": "💾 正在保存字体 : {file}",
         "done": "✅ 完成! {sec:.2f}s | {mb:.2f} MB",
@@ -195,6 +198,7 @@ I18N = {
         "up_to_date": "✅ Шрифт уже обновлен до Emoji {ver}! Патч не требуется.",
         "new_cps": "🎯 Новые эмодзи  : {n} ({list})",
         "new_seqs": "🔗 Новые ZWJ/GSUB: {n} правил",
+        "budget": "🛡️  Бюджет глифов    : {total}/65535 | Переработано COLR: {used} | Свободно для U19+: {free}",
         "injected": "✨ Добавлено     : +{n} битмапов (метрики {v})",
         "save": "💾 Сохранение    : {file}",
         "done": "✅ ГОТОВО! {sec:.2f}с | {mb:.2f} МБ",
@@ -348,9 +352,11 @@ ROUND_FACE_HAND_PREFIXES = (
 )
 
 VENDOR_SCALE_PROFILES = {
-    "Samsung One UI Emoji": {"hero_fill": 0.99, "obj_fill": 0.94, "nudge": -3},
-    "Apple Color Emoji":    {"hero_fill": 0.95, "obj_fill": 0.91, "nudge": -2},
+    "Samsung One UI Emoji":   {"hero_fill": 0.99, "obj_fill": 0.94, "nudge": -3},
+    "Windows 11 Fluent 3D":   {"hero_fill": 0.97, "obj_fill": 0.93, "nudge": -2},
+    "Apple Color Emoji":      {"hero_fill": 0.95, "obj_fill": 0.91, "nudge": -2},
 }
+
 DEFAULT_SCALE_PROFILE = {"hero_fill": 0.93, "obj_fill": 0.90, "nudge": -1}
 
 
@@ -479,7 +485,6 @@ def upgrade_font_from_noto(target_path, donor_path, out_path, lang="en"):
     vis_w, vis_h, med_bx, med_by, med_adv = measure_target_geometry(target_font)
     print(tr["geom"].format(vw=vis_w, vh=vis_h, bx=med_bx, by=med_by, adv=med_adv))
 
-    # Lọc các chuỗi ZWJ/tông da/VS16 cần lấy từ Noto 3D
     missing_set = set(missing_base_cps)
     selected_seqs = {}
     for seq_cps, donor_g in donor_seqs.items():
@@ -494,8 +499,6 @@ def upgrade_font_from_noto(target_path, donor_path, out_path, lang="en"):
             if all(cp in target_cmap or cp in missing_set or cp in (0x200D, 0xFE0F) for cp in seq_cps):
                 selected_seqs[seq_cps] = donor_g
 
-
-
     if not missing_base_cps and not selected_seqs:
         print(tr["up_to_date"].format(ver=cur_ver))
         target_font.save(out_path)
@@ -507,7 +510,6 @@ def upgrade_font_from_noto(target_path, donor_path, out_path, lang="en"):
     print(tr["new_cps"].format(n=len(missing_base_cps), list=hex_preview or "None"))
     print(tr["new_seqs"].format(n=len(selected_seqs)))
 
-    # Chuẩn bị chiều ngang hmtx chuẩn của font đích
     sample_adv_upem = target_upem
     for probe in (0x1F600, 0x1F602, 0x2764):
         gn = target_cmap.get(probe)
@@ -518,30 +520,50 @@ def upgrade_font_from_noto(target_path, donor_path, out_path, lang="en"):
     glyph_order = list(target_font.getGlyphOrder())
     glyf_table = target_font["glyf"] if "glyf" in target_font else None
 
-    donor_to_target_gname = {}
-    for cp in missing_base_cps:
-        dg = donor_cmap[cp]
-        tg = f"noto_u{cp:X}"
-        donor_to_target_gname[dg] = tg
+    protected = {".notdef", ".null", "nonmarkingreturn", "space"} | set(target_cmap.values()) | set(target_seqs.values())
+    if "COLR" in target_font:
+        ct = target_font["COLR"].table
+        if getattr(ct, "BaseGlyphList", None):
+            protected.update(r.BaseGlyph for r in ct.BaseGlyphList.BaseGlyphPaintRecord)
+        if getattr(ct, "BaseGlyphRecordArray", None):
+            protected.update(r.BaseGlyph for r in ct.BaseGlyphRecordArray.BaseGlyphRecord)
+    for sd in target_font["CBDT"].strikeData:
+        protected.update(sd.keys())
 
-    for seq_cps, dg in selected_seqs.items():
-        if dg not in donor_to_target_gname:
-            tag = "_".join(f"{c:X}" for c in seq_cps[:4])
-            donor_to_target_gname[dg] = f"noto_seq_{tag}_{len(donor_to_target_gname)}"
+    recyclable_slots = [gn for gn in glyph_order if gn not in protected]
+    recyclable_slots.reverse()
+    recycled_used = 0
 
-    for dg, tg in donor_to_target_gname.items():
-        if tg not in glyph_order:
-            glyph_order.append(tg)
+    def alloc_slot(preferred):
+        nonlocal recycled_used
+        if recyclable_slots:
+            tg = recyclable_slots.pop()
+            recycled_used += 1
+        else:
+            tg = preferred
+            if tg not in glyph_order:
+                glyph_order.append(tg)
         if glyf_table is not None and tg not in glyf_table.glyphs:
             eg = Glyph()
             eg.numberOfContours = 0
             eg.xMin = eg.yMin = eg.xMax = eg.yMax = 0
             glyf_table.glyphs[tg] = eg
         hmtx[tg] = (sample_adv_upem, 0)
+        return tg
+
+    donor_to_target_gname = {}
+    for cp in missing_base_cps:
+        dg = donor_cmap[cp]
+        donor_to_target_gname[dg] = alloc_slot(f"noto_u{cp:X}")
+
+    for seq_cps, dg in selected_seqs.items():
+        if dg not in donor_to_target_gname:
+            tag = "_".join(f"{c:X}" for c in seq_cps[:4])
+            donor_to_target_gname[dg] = alloc_slot(f"noto_seq_{tag}_{len(donor_to_target_gname)}")
 
     target_font.setGlyphOrder(glyph_order)
 
-    # Cập nhật cmap (Format 4 & 12)
+    # Cập nhật cmap (Format 4 & 12) cho các mã emoji mới
     for cp in missing_base_cps:
         tg = donor_to_target_gname[donor_cmap[cp]]
         target_cmap[cp] = tg
@@ -550,7 +572,6 @@ def upgrade_font_from_noto(target_path, donor_path, out_path, lang="en"):
                 if sub.format == 4 and cp > 0xFFFF:
                     continue
                 sub.cmap[cp] = tg
-
     # Đóng gói bitmap vào tất cả strike của font đích theo đúng thước hình học đã đo
     t_cblc = target_font["CBLC"]
     t_cbdt = target_font["CBDT"]
@@ -648,12 +669,17 @@ def upgrade_font_from_noto(target_path, donor_path, out_path, lang="en"):
             for fg in ligs:
                 ligs[fg].sort(key=lambda l: l.CompCount, reverse=True)
 
-            if "GDEF" in target_font and hasattr(target_font["GDEF"].table, "GlyphClassDef"):
+            if "GDEF" in target_font and getattr(target_font["GDEF"].table, "GlyphClassDef", None) is not None:
                 cdefs = target_font["GDEF"].table.GlyphClassDef.classDefs
                 for tg in donor_to_target_gname.values():
                     cdefs[tg] = 2
 
     print(tr["injected"].format(n=injected_cnt, v=vendor_name))
+    print(tr["budget"].format(
+        total=len(glyph_order),
+        used=recycled_used,
+        free=len(recyclable_slots) + (65535 - len(glyph_order)),
+    ))
     print(tr["save"].format(file=out_path))
     target_font.save(out_path)
     target_font.close()
@@ -661,6 +687,7 @@ def upgrade_font_from_noto(target_path, donor_path, out_path, lang="en"):
 
     mb = os.path.getsize(out_path) / (1024 * 1024)
     print(tr["done"].format(sec=time.time() - t0, mb=mb))
+
 
 
 def run_interactive_wizard():
@@ -703,3 +730,4 @@ if __name__ == "__main__":
         p.add_argument("--lang", choices=["en", "vi", "zh", "ru"], default="en", help="UI language")
         args = p.parse_args()
         upgrade_font_from_noto(args.target_ttf, args.donor_ttf, args.output_ttf, lang=args.lang)
+
