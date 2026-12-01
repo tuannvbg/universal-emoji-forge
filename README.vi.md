@@ -26,7 +26,7 @@
 </p>
 
 **Đọc tài liệu bằng ngôn ngữ khác:**  
-[🇺🇸 English](README.md) | 🇻🇳 **Tiếng Việt** | [🇨🇳 中文](README.zh.md) | [🇷🇺 Русский](README.ru.md)  
+[🇺🇸 English](README.md) | 🇻🇳 **Tiếng Việt** | [🇨🇳 中文 (China)](README.zh.md) | [🇷🇺 Русский (Russia)](README.ru.md)  
 🌐 **Trang chủ:** [tuannvbg.github.io/universal-emoji-forge](https://tuannvbg.github.io/universal-emoji-forg) | 📘 **Sổ Tay Kỹ Thuật:** [🛠️ Bài Học Kỹ Thuật Chuyên Sâu](ENGINEERING_NOTES.vi.md)
 
 </div>
