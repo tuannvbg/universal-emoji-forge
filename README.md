@@ -1,32 +1,31 @@
 <div align="center">
 
 # 🎨 Universal Emoji Forge
-<div align="center">
-  <p>
-    <a href="https://github.com/tuannvbg/universal-emoji-forge/releases">
-      <img src="https://img.shields.io/github/downloads/tuannvbg/universal-emoji-forge/total?label=Downloads&style=flat" alt="Downloads"/>
-    </a>
-    <a href="https://github.com/tuannvbg/universal-emoji-forge/stargazers">
-      <img src="https://img.shields.io/github/stars/tuannvbg/universal-emoji-forge?color=green&label=Stars&style=flat" alt="Stars"/>
-    </a>
-    <a href="https://github.com/tuannvbg/universal-emoji-forge/subscription">
-      <img src="https://img.shields.io/github/watchers/tuannvbg/universal-emoji-forge?color=green&label=Watchers&style=flat" alt="Watchers"/>
-    </a>
-    <a href="https://github.com/tuannvbg/universal-emoji-forge/forks">
-      <img src="https://img.shields.io/github/forks/tuannvbg/universal-emoji-forge?label=Forks&style=flat-square" alt="Forks"/>
-    </a>
+### Cross-Vendor Emoji Restoration, Unicode 18.0+ Upgrader & Mobile Theme Packager
+<p>
+  <a href="https://github.com/tuannvbg/universal-emoji-forge/releases">
+    <img src="https://img.shields.io/github/downloads/tuannvbg/universal-emoji-forge/total?label=Downloads&style=flat" alt="Downloads"/>
+  </a>
+  <a href="https://github.com/tuannvbg/universal-emoji-forge/stargazers">
+    <img src="https://img.shields.io/github/stars/tuannvbg/universal-emoji-forge?color=green&label=Stars&style=flat" alt="Stars"/>
+  </a>
+  <a href="https://github.com/tuannvbg/universal-emoji-forge/subscription">
+    <img src="https://img.shields.io/github/watchers/tuannvbg/universal-emoji-forge?color=green&label=Watchers&style=flat" alt="Watchers"/>
+  </a>
+  <a href="https://github.com/tuannvbg/universal-emoji-forge/forks">
+    <img src="https://img.shields.io/github/forks/tuannvbg/universal-emoji-forge?label=Forks&style=flat-square" alt="Forks"/>
+  </a>
 </p>
-</div>
-### Cross-Vendor Emoji Restoration, Unicode 18.0 Upgrader & Mobile Theme Packager
-
-[![Python](https://shields.io)](https://python.org)
-[![OpenType](https://shields.io)](https://microsoft.com)
-[![Unicode](https://shields.io)](https://unicode.org)
-[![Platform](https://shields.io)](#)
+<p>
+  <a href="https://python.org"><img src="https://shields.io" alt="Python"/></a>
+  <a href="https://microsoft.com"><img src="https://shields.io" alt="OpenType"/></a>
+  <a href="https://unicode.org"><img src="https://shields.io" alt="Unicode"/></a>
+  <a href="https://github.io"><img src="https://shields.io" alt="Website"/></a>
+</p>
 
 **Read this in other languages:**  
 🇺🇸 **English** | [🇻🇳 Tiếng Việt](README.vi.md) | [🇨🇳 中文](README.zh.md) | [🇷🇺 Русский](README.ru.md)  
-📘 **Deep-Dive Engineering:** [🛠️ Engineering Notes: Challenges & Solutions](ENGINEERING_NOTES.md)
+🌐 **Interactive Website:** [tuannvbg.github.io/universal-emoji-forge](https://tuannvbg.github.io/universal-emoji-forg) | 📘 **Deep-Dive Engineering:** [🛠️ Engineering Notes](ENGINEERING_NOTES.md)
 
 </div>
 
@@ -34,8 +33,9 @@
 
 ## 🌟 Overview
 
-**Universal Emoji Forge** is more than a simple font converter—it is an end-to-end **Emoji Restoration & Generation Upgrade Studio**. It takes community-packaged `.ttc` / `.ttf` emoji ports from GitHub or the internet (such as **Apple iOS**, **Samsung OneUI**, **JoyPixels**, **Twemoji**, or **WhatsApp**), repairs missing composite ligatures and flags, upgrades legacy fonts up to **Unicode 17.0 & 18.0+** using **Google Noto 3D**, and packages ready-to-install fonts for **Windows 10/11** and **Honor / Huawei MagicOS (`.hwt`)**.
-<div align="center">
+**Universal Emoji Forge** is more than a simple font converter—it is an end-to-end **Emoji Restoration & Generation Upgrade Studio**. It takes community-packaged `.ttc` / `.ttf` emoji ports from GitHub or the internet (such as **Google Noto 3D**, **Apple iOS**, **Samsung OneUI**, **JoyPixels**, **Twemoji**, or **WhatsApp**), repairs missing composite ligatures and flags, upgrades legacy and hybrid fonts up to **Unicode 17.0 & 18.0+** using **Google Noto 3D** with **zero GID bloat**, and packages ready-to-install fonts for **Windows 10/11** and **Honor / Huawei MagicOS (`.hwt`)**.
+
+---
 
 ## 📸 Real-Device Showcase & Automated QA Proof
 
@@ -63,13 +63,13 @@
 
 ---
 
-### ✨ Key Capabilities
+## ✨ Key Capabilities
 
 1. **Multi-Vendor `sbix` ➔ `CBDT/CBLC` Restoration (`sbix2cbdt_universal_pro.py`):**
-   * Translates Apple's proprietary `morx` (AAT) state machines into **7,300+ OpenType `GSUB` ligatures**.
+   * Translates Apple's proprietary `morx` (AAT) state machines into **7,300+ OpenType `GSUB` ligatures** and consolidates fragmented lookups into `Lookup 0`.
    * Dynamically synthesizes missing runtime composites: **34 ZWJ family portraits**, **full-body Emoji 12.0 & 13.1/14.0 holding-hands couples**, and **default yellow + skin-toned kiss/heart couples**.
    * Completes all **258 ISO 3166-1 flags** (fetching the 10 rare territory flags and text-presentation symbols `♀️`, `♂️`, `⚕️` with offline caching).
-   * Locks skin-tone modifiers (`U+1F3FB..U+1F3FF`) as `Mark (class = 3)` in `GDEF` and synchronizes `VS16` variants.
+   * Clamps `BearingY` to the typographic ascender (`85% ppem`) to prevent top-edge clipping on Windows 11 and locks skin-tone modifiers (`U+1F3FB..U+1F3FF`) as `Mark (class = 3)` in `GDEF`.
 2. **Cross-Vendor Unicode 18.0+ Upgrader (`merge_emoji_font_from_noto.py`):**
    * Auto-detects target font vendor (`Samsung OneUI`, `Apple Color Emoji`, `Windows 11 Fluent 3D`, etc.) and current Unicode Emoji layer (`13.0` ➔ `18.0+`).
    * Extracts only missing Unicode 17.0/18.0+ glyphs and ZWJ sequences from **Google Noto 3D** and applies **Per-Vendor Optical Scale Profiles** so upgraded glyphs match native artwork pixel-for-pixel.
@@ -78,7 +78,7 @@
    * Embeds normalized `CBDT/CBLC` bitmaps, `GDEF` mark classes, and `cmap Format 14 (UVS)` directly into `DroidSansChinese.ttf` inside an `.hwt` theme package—ready to apply with **zero root required**.
 4. **Automated HarfBuzz QA Auditor (`forge_studio_pro.py`):**
    * One-command studio orchestrator with a built-in `uharfbuzz` + `CBDT` binary auditor that validates **258 ISO flags**, **`GDEF` skin marks**, and **32 high-risk edge cases (Emoji 1.0 – 18.0)** in `< 0.5s`.
-
+---
 
 ## 🏗️ 3-Tier Architecture
 
@@ -96,7 +96,7 @@
 │ • morx -> GSUB       │ ───► │ • U13.0 -> U18.0+    │ ───► │   DroidSansChinese   │
 │ • 34 ZWJ Families    │      │ • Noto 3D Donor      │      │ • GDEF Mark(3) Lock  │
 │ • Full-Body Couples  │      │ • Per-Vendor Optical │      │ • VS16 Format 14 UVS │
-│ • 258 ISO Flags      │      │   Tailoring (109px)  │      │ • Rootless .hwt Pack │
+│ • 258 ISO Flags      │      │   + COLR Slot Reuse  │      │ • Rootless .hwt Pack │
 └──────────────────────┘      └──────────────────────┘      └──────────────────────┘
            │                             │                             │
            ▼                             ▼                             ▼
@@ -111,14 +111,21 @@
 universal-emoji-forge/
 ├── forge_studio_pro.py                  # Unified 3-Tier Studio Orchestrator & HarfBuzz QA Auditor
 ├── sbix2cbdt_universal_pro.py           # Tier 1: Multi-Vendor sbix -> 109px CBDT/CBLC & morx->GSUB Engine
-├── merge_emoji_font_from_noto.py        # Tier 2: Cross-Vendor Unicode 17.0 & 18.0+ Optical Upgrader
+├── merge_emoji_font_from_noto.py        # Tier 2: Cross-Vendor U17/U18+ Optical Upgrader & COLR Slot Recycler
 ├── merge_emoji_into_honor_font_pro.py   # Tier 3: Honor / Huawei MagicOS .hwt Theme Packager
+├── forge_showcase_grid.py               # Automated 4K Visual Poster Generator (261 Flags + U1.0-U18.0+)
+├── index.html                           # 4-Language Interactive GitHub Pages Showcase Website
+├── assets/                              # Visual Showcase Posters, Device Proofs & HarfBuzz QA Logs
 ├── vendor_symbols/                      # Offline cache for vendor-specific symbols & 10 rare ISO flags
-├── ENGINEERING_NOTES.md                 # Deep-dive technical challenges & solutions (EN/VI/ZH/RU)
-├── README.md                            # English Documentation
-├── README.vi.md                         # Vietnamese Documentation (Tiếng Việt)
-├── README.zh.md                         # Chinese Documentation (中文说明)
-├── README.ru.md                         # Russian Documentation (Русский)
+├── ENGINEERING_NOTES.md                 # Engineering Handbook — English
+├── ENGINEERING_NOTES.vi.md              # Engineering Handbook — Vietnamese (Tiếng Việt)
+├── ENGINEERING_NOTES.zh.md              # Engineering Handbook — Chinese (中文)
+├── ENGINEERING_NOTES.ru.md              # Engineering Handbook — Russian (Русский)
+├── README.md                            # Main Documentation — English
+├── README.vi.md                         # Documentation — Vietnamese (Tiếng Việt)
+├── README.zh.md                         # Documentation — Chinese (中文说明)
+├── README.ru.md                         # Documentation — Russian (Русский)
+├── LICENSE                              # MIT License
 └── .gitignore
 ```
 
@@ -133,9 +140,9 @@ git clone https://github.com
 cd universal-emoji-forge
 ```
 
-### Input Files Needed (Not Included in Repo)
-* **Source Vendor Font (`.ttc` / `.ttf`):** Community-packaged `sbix` emoji ports from GitHub/Internet (e.g., `AppleColorEmoji-HD.ttc`, `oneui.ttc`, `Noto-3D-192.ttf`).
-* **Unicode 18.0+ Donor Font (for Tier 2):** A `109px` `CBDT` build of Google Noto 3D (`Noto-3D-Win11.ttf`, generated by running Tier 1 on `Noto-3D-192.ttf`).
+### Input Files Needed (Available in [Releases](https://github.com/tuannvbg/universal-emoji-forge/releases/tag/v1.0.0-build-sources))
+* **Source Vendor Font (`.ttc` / `.ttf`):** Community-packaged `sbix` emoji ports (e.g., `Noto-3D-192.ttf`, `AppleColorEmoji-HD.ttc`, `oneui.ttc`).
+* **Unicode 18.0+ Donor Font (for Tier 2):** A `109px` `CBDT` build of Google Noto 3D (`Noto-3D-Win11-U18.ttf`).
 * **Template `.hwt` Theme (for Tier 3):** Any valid Honor/Huawei `.hwt` font theme containing `fonts/DroidSansChinese.ttf` (`template.hwt`).
 
 ---
@@ -155,8 +162,8 @@ python forge_studio_pro.py
 # Step 1: Convert & restore community Apple/Samsung .ttc into standardized 109px CBDT
 python sbix2cbdt_universal_pro.py AppleColorEmoji-HD.ttc Apple-3D-Base.ttf --lang en
 
-# Step 2: Upgrade to Unicode 17.0 & 18.0+ with per-vendor optical tailoring
-python merge_emoji_font_from_noto.py Apple-3D-Base.ttf Noto-3D-Win11.ttf Apple-3D-Win11-U18.ttf --lang en
+# Step 2: Upgrade to Unicode 17.0 & 18.0+ with per-vendor optical tailoring & COLR slot recycling
+python merge_emoji_font_from_noto.py Apple-3D-Base.ttf Noto-3D-Win11-U18.ttf Apple-3D-Win11-U18.ttf --lang en
 
 # Step 3: Package into a rootless Honor / Huawei MagicOS .hwt theme
 python merge_emoji_into_honor_font_pro.py template.hwt Apple-3D-Win11-U18.ttf Apple-3D-Honor-U18.hwt --lang en
