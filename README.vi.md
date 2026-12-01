@@ -186,7 +186,22 @@ Lệnh `forge_studio_pro.py --qa <file.ttf|file.hwt>` kiểm chứng **100% tín
 
 ---
 
-## 🙌 Ghi Công
-* **Ý tưởng, Kiến trúc, Kiểm thử thực tế & Cân chỉnh hình ảnh:** `tuannvbg`
+## 💻 Hướng Dẫn Cài Đặt
+
+* **Windows 11 / 10:** Nhấp chuột phải vào tệp font `.ttf` (`Noto-3D-Win11-U18.ttf`, `Apple-3D-Win11-U18.ttf` hoặc `OneUI-3D-Win11-U18.ttf`) chọn **Install for all users** (hoặc cấu hình Registry) và khởi động lại máy.
+* **Honor / Huawei (MagicOS / EMUI):** Chép tệp `.hwt` vào thư mục `Honor/Themes/` hoặc `Huawei/Themes/` và áp dụng qua ứng dụng **Chủ đề**.
+
+---
+
+## 🙏 Ghi Công & Các Công Cụ Hỗ Trợ
+
+* **Thư viện mã nguồn mở:** Bao gồm [FontTools](https://github.com/FontTools), [HarfBuzz](https://github.io/HarfBuzz) & [uHarfBuzz](https://github.com/HarfBuzz), [Skia](https://skia.org) & [skia-python](https://github.com/skia-python), [pngquant](https://pngquant.org), [Pillow (PIL Fork)](https://python-pillow.org), [Google Noto Color Emoji](https://github.com/googlefonts/noto-emoji), cùng các dự án nền tảng từ [tuannvbg](https://github.com/tuannvbg).
+* **Môi trường & Bộ gõ:** **Notepad++**, **UniKey** trên PC; **Termux**, **Pydroid 3**, **Vikey** và **Laban Key** trên Android.
+* **Trợ lý AI:** Google Gemini, xAI Grok, OpenAI ChatGPT, ByteDance Dola AI và Microsoft Copilot.
+
+---
+
+## 🙌 Tác Giả
+* **Ý tưởng, Kiến trúc, Kiểm thử & Cân chỉnh:** `tuannvbg`
 * **Phát triển mã nguồn lõi:** Google Gemini
 
