@@ -24,7 +24,7 @@
 </p>
 
 **Read this in other languages:**  
-🇺🇸 **English** | [🇻🇳 Tiếng Việt](README.vi.md) | [🇨🇳 中文](README.zh.md) | [🇷🇺 Русский](README.ru.md)  
+🇺🇸 **English** | [🇻🇳 Tiếng Việt (Vietnam)](README.vi.md) | [🇨🇳 中文 (China)](README.zh.md) | [🇷🇺 Русский (Russia)](README.ru.md)  
 🌐 **Interactive Website:** [tuannvbg.github.io/universal-emoji-forge](https://tuannvbg.github.io/universal-emoji-forg) | 📘 **Deep-Dive Engineering:** [🛠️ Engineering Notes](ENGINEERING_NOTES.md)
 
 </div>
