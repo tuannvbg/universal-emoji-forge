@@ -198,12 +198,12 @@ This project was made possible thanks to the following open-source libraries, de
 
 ### 1. Core Open-Source Libraries & Related Projects
 * **[FontTools](https://github.com/FontTools)** — Created by **Just van Rossum** and maintained by **Behdad Esfahbod** & the **Google Fonts** team; powers low-level OpenType/TrueType binary table manipulation (`sbix`, `morx`, `CBDT`, `CBLC`, `GSUB`, `GDEF`, `cmap`).
-* **[HarfBuzz](https://github.io) & [uHarfBuzz](https://github.com/uHarfBuzz)** — Created by **Behdad Esfahbod**; OpenType text-shaping engine used for `morx` rule discovery, automated QA auditing, and preview rendering.
+* **[HarfBuzz](https://github.com/harfbuzz) & [uHarfBuzz](https://github.com/uHarfBuzz)** — Created by **Behdad Esfahbod**; OpenType text-shaping engine used for `morx` rule discovery, automated QA auditing, and preview rendering.
 * **[Skia](https://skia.org) & [skia-python](https://github.com/skia-python)** — **Google's** open-source 2D graphics engine (Python bindings by **Kota Yamaguchi**); renders high-resolution PNG grids and showcase posters.
 * **[pngquant](https://pngquant.org)** — Developed by **Kornel Lesiński (PorneL)**; lossy PNG compressor preserving full alpha transparency while drastically shrinking `CBDT` table size.
 * **[Pillow (PIL Fork)](https://python-pillow.org)** — Maintained by **Jeffrey A. Clark (aclark4life)** & contributors; handles pixel-accurate bounding-box trimming (`getbbox`), `LANCZOS` resampling, and `FASTOCTREE` quantization.
 * **[Google Noto Color Emoji](https://github.com/googlefonts/noto-emoji)** — Unicode 17.0 & 18.0+ open-source emoji artwork under Apache-2.0 / OFL licenses.
-* **[tuannvbg/unicode-flags-for-windows](https://github.com)** & **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)** — The first two pioneering generations of the `tuannvbg` Open-Source Emoji Ecosystem Trilogy.
+* **[tuannvbg/unicode-flags-for-windows](https://github.com/tuannvbg/unicode-flags-for-windows)** & **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)** — The first two pioneering generations of the `tuannvbg` Open-Source Emoji Ecosystem Trilogy.
 
 ### 2. Development Environments & Input Methods (PC & Mobile)
 * **Windows PC:** **Notepad++** (with the `MarkdownViewer++` plugin for rapid code and documentation editing) and **UniKey** (standard Vietnamese input method).
