@@ -44,7 +44,7 @@
 ### 🎨 Full 261 Flags & Unicode 1.0 – 18.0+ Visual Poster (`2382×1324 px`, `323/323 1-Glyph Bitmaps`)
 ![Universal Emoji Forge Poster](assets/noto3d_full_poster.png)
 
-</div>
+
 
 | 🖥️ Windows 11 Notepad (Emoji 1.0 – 18.0+) | 📱 Honor MagicOS Vikey Keyboard (`.hwt` Rootless) |
 | :---: | :---: |
@@ -61,7 +61,7 @@
 | ![Fluent 3D U18+ Slot Recycling Proof](assets/terminal_fluent_u18_proof.png) |
 | *`ttx -l` & `Glyph Budget` audit: Upgrades `seguiemj_pc_3d.ttf` (`COLR+CBDT`) to U18.0+ by recycling `19` internal `COLR` slots (`65,180/65,535` unchanged, `58,273` free CBDT slots for U19.0+)* |
 
-
+</div>
 
 ### ✨ Key Capabilities
 
