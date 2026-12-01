@@ -188,20 +188,37 @@ Lệnh `forge_studio_pro.py --qa <file.ttf|file.hwt>` kiểm chứng **100% tín
 
 ## 💻 Hướng Dẫn Cài Đặt
 
-* **Windows 11 / 10:** Nhấp chuột phải vào tệp font `.ttf` (`Noto-3D-Win11-U18.ttf`, `Apple-3D-Win11-U18.ttf` hoặc `OneUI-3D-Win11-U18.ttf`) chọn **Install for all users** (hoặc cấu hình Registry) và khởi động lại máy.
-* **Honor / Huawei (MagicOS / EMUI):** Chép tệp `.hwt` vào thư mục `Honor/Themes/` hoặc `Huawei/Themes/` và áp dụng qua ứng dụng **Chủ đề**.
+* **Windows 11 / 10:**  
+  Nhấp chuột phải vào tệp font `.ttf` đã tạo (`Noto-3D-Win11-U18.ttf`, `Apple-3D-Win11-U18.ttf`, hoặc `OneUI-3D-Win11-U18.ttf`) → chọn **Install for all users** (hoặc trỏ khóa `"Segoe UI Emoji (TrueType)"` trong `HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Fonts` sang tên tệp font mới), sau đó khởi động lại máy tính hoặc trình duyệt.
+* **Honor / Huawei (MagicOS / EMUI — Không Cần Root):**  
+  Chép tệp giao diện `.hwt` đã tạo (`Noto-3D-Honor-U18.hwt`) vào thư mục `Bộ nhớ trong/Honor/Themes/` (hoặc `Huawei/Themes/`), mở ứng dụng **Chủ đề (Themes)** mặc định → **Tôi (Me)** → **Chủ đề (Themes)** và nhấn **Áp dụng (Apply)**.
 
 ---
 
 ## 🙏 Ghi Công & Các Công Cụ Hỗ Trợ
 
-* **Thư viện mã nguồn mở:** Bao gồm [FontTools](https://github.com/FontTools), [HarfBuzz](https://github.io/HarfBuzz) & [uHarfBuzz](https://github.com/HarfBuzz), [Skia](https://skia.org) & [skia-python](https://github.com/skia-python), [pngquant](https://pngquant.org), [Pillow (PIL Fork)](https://python-pillow.org), [Google Noto Color Emoji](https://github.com/googlefonts/noto-emoji), cùng các dự án nền tảng từ [tuannvbg](https://github.com/tuannvbg).
-* **Môi trường & Bộ gõ:** **Notepad++**, **UniKey** trên PC; **Termux**, **Pydroid 3**, **Vikey** và **Laban Key** trên Android.
-* **Trợ lý AI:** Google Gemini, xAI Grok, OpenAI ChatGPT, ByteDance Dola AI và Microsoft Copilot.
+Dự án này được hoàn thiện nhờ sự hỗ trợ của các thư viện mã nguồn mở, môi trường phát triển, bộ gõ và các trợ lý AI sau đây:
+
+### 1. Các Thư Viện Mã Nguồn Mở Lõi & Dự Án Liên Quan
+* **[FontTools](https://github.com/FontTools)** — Sáng lập bởi **Just van Rossum** và duy trì bởi **Behdad Esfahbod** cùng đội ngũ **Google Fonts**; đảm nhiệm việc đọc ghi và chỉnh sửa cấp thấp các bảng nhị phân OpenType/TrueType (`sbix`, `morx`, `CBDT`, `CBLC`, `GSUB`, `GDEF`, `cmap`).
+* **[HarfBuzz](https://github.com/harfbuzz) & [uHarfBuzz](https://github.com/harfbuzz/uharfbuzz)** — Sáng lập bởi **Behdad Esfahbod**; bộ máy định hình văn bản OpenType phục vụ việc dò tìm quy tắc `morx`, kiểm định QA tự động và kết xuất xem trước.
+* **[Skia](https://skia.org) & [skia-python](https://github.com/skia-python)** — Thư viện đồ họa 2D mã nguồn mở của **Google** (bản gắn kết Python bởi **Kota Yamaguchi**); dùng để kết xuất lưới PNG độ phân giải cao và poster tổng phổ 4K.
+* **[pngquant](https://pngquant.org)** — Phát triển bởi **Kornel Lesiński (PorneL)**; công cụ nén PNG giữ trọn vẹn kênh trong suốt Alpha đồng thời thu gọn đáng kể dung lượng bảng `CBDT`.
+* **[Pillow (PIL Fork)](https://python-pillow.org)** — Duy trì bởi **Jeffrey A. Clark (aclark4life)** và cộng đồng; xử lý cắt viền chuẩn từng pixel (`getbbox`), lấy mẫu lại độ nét cao `LANCZOS` và lượng tử hóa màu `FASTOCTREE`.
+* **[Google Noto Color Emoji](https://github.com/googlefonts/noto-emoji)** — Kho tài nguyên đồ họa emoji mã nguồn mở chuẩn Unicode 17.0 & 18.0+ theo giấy phép Apache-2.0 / OFL.
+* **[tuannvbg/unicode-flags-for-windows](https://github.com)** & **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)** — Hai thế hệ tiên phong đầu tiên trong Bộ Ba Hệ Sinh Thái Emoji Mã Nguồn Mở của `tuannvbg`.
+
+### 2. Môi Trường Phát Triển & Bộ Gõ (PC & Di Động)
+* **Windows PC:** **Notepad++** (kết hợp plugin `MarkdownViewer++` để biên tập mã nguồn và tài liệu tốc độ cao) cùng **UniKey** (bộ gõ tiếng Việt tiêu chuẩn).
+* **Android Di Động:** **Termux** và **Pydroid 3** (môi trường dòng lệnh và trình chạy Python gốc ngay trên điện thoại), cùng **Vikey** và **Laban Key** (hỗ trợ gõ phím và kiểm thử thực tế bàn phím emoji trên Honor MagicOS).
+
+### 3. Các Trợ Lý AI Đồng Hành
+* **Google Gemini**, **ByteDance Dola AI**, **Anthropic Claude AI**, **OpenAI ChatGPT**, **xAI Grok** và **Microsoft Copilot** — Những người bạn đồng hành kỹ thuật đắc lực trong suốt quá trình phân tích cấu trúc nhị phân OpenType, tối ưu hóa dây chuyền xử lý đa luồng, phản biện kiến trúc (khơi nguồn cho đột phá tái chế slot `COLR` không tăng GID) và kiểm thử thực tế đa nền tảng Windows & Android.
 
 ---
 
 ## 🙌 Tác Giả
-* **Ý tưởng, Kiến trúc, Kiểm thử & Cân chỉnh:** `tuannvbg`
+* **Ý tưởng, Kiến trúc, Kiểm thử thực tế & Cân chỉnh hình ảnh:** `tuannvbg`
 * **Phát triển mã nguồn lõi:** Google Gemini
+
 
