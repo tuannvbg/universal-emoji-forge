@@ -182,7 +182,7 @@ python forge_studio_pro.py --qa Apple-3D-Honor-U18.hwt --lang vi
 Lệnh `forge_studio_pro.py --qa <file.ttf|file.hwt>` kiểm chứng **100% tính toàn vẹn nhị phân và định hình chữ** trong `< 0,5 giây`:
 * **`ISO_258_FLAGS`:** Xác nhận toàn bộ **258 quốc kỳ ISO 3166-1** (bao gồm `AC, BV, CP, DG, EA, HM, MF, SJ, TA, UM`) hiển thị đúng 1 ảnh bitmap duy nhất.
 * **`GDEF_Skin_Marks`:** Xác nhận cả 5 tông da (`U+1F3FB..U+1F3FF`) được khóa ở lớp `Mark (3)` để ngăn lỗi tách cụm ký tự trên Android Minikin.
-* **32 Tổ Hợp Khó Nhất (`Emoji 1.0` ➔ `18.0`):** Kiểm tra `♀️♂️⚕️`, `💑`, `💏`, `👩❤️💋👨`, `🛌..🛌🏿`, gia đình ZWJ (`👨‍👩‍👧‍👦`), `🕵️‍♀️`, `🏊‍♂️`, `🏌🏻..🏌🏿`, cặp đôi nắm tay toàn thân (`👭🏻`, `👬🏿`, `👩🏽‍🤝‍👨🏻`), `🤽🏿‍♀️`, `  `, `🧑‍🩰`, `  `, và `  🏿`.
+* **32 Tổ Hợp Khó Nhất (`Emoji 1.0` ➔ `18.0`):** Kiểm tra `♀️♂️⚕️`, `💑`, `💏`, `👩‍❤️‍👨`, `🛌..🛌🏿`, gia đình ZWJ (`👨‍👩‍👧‍👦`), `🕵️‍♀️`, `🏊‍♂️`, `🏌🏻..🏌🏿`, cặp đôi nắm tay toàn thân (`👭🏻`, `👬🏿`, `👩🏽‍🤝‍👨🏻`), `🤽🏿‍♀️`, `  `, `🧑‍🩰`, `  `, và `  🏿`.
 
 ---
 
