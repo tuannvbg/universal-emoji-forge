@@ -183,6 +183,38 @@ Running `forge_studio_pro.py --qa <file.ttf|file.hwt>` verifies **100% binary & 
 
 ---
 
+## 💻 Installation Guide
+
+* **Windows 11 / 10:**  
+  Right-click your generated `.ttf` font (`Noto-3D-Win11-U18.ttf`, `Apple-3D-Win11-U18.ttf`, or `OneUI-3D-Win11-U18.ttf`) → select **Install for all users** (or point `"Segoe UI Emoji (TrueType)"` in `HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Fonts` to the new font filename), then restart your PC or browser.
+* **Honor / Huawei (MagicOS / EMUI — Zero Root Required):**  
+  Copy the generated `.hwt` theme file (`Noto-3D-Honor-U18.hwt`) to `Internal Storage/Honor/Themes/` (or `Huawei/Themes/`), open the system **Themes** app → **Me** → **Themes**, and tap **Apply**.
+
+---
+
+## 🙏 Acknowledgments & Supporting Tools
+
+This project was made possible thanks to the following open-source libraries, development environments, input methods, and AI assistants:
+
+### 1. Core Open-Source Libraries & Related Projects
+* **[FontTools](https://github.com)** — Created by **Just van Rossum** and maintained by **Behdad Esfahbod** & the **Google Fonts** team; powers low-level OpenType/TrueType binary table manipulation (`sbix`, `morx`, `CBDT`, `CBLC`, `GSUB`, `GDEF`, `cmap`).
+* **[HarfBuzz](https://github.io) & [uHarfBuzz](https://github.com)** — Created by **Behdad Esfahbod**; OpenType text-shaping engine used for `morx` rule discovery, automated QA auditing, and preview rendering.
+* **[Skia](https://skia.org) & [skia-python](https://github.com)** — **Google's** open-source 2D graphics engine (Python bindings by **Kota Yamaguchi**); renders high-resolution PNG grids and showcase posters.
+* **[pngquant](https://pngquant.org)** — Developed by **Kornel Lesiński (PorneL)**; lossy PNG compressor preserving full alpha transparency while drastically shrinking `CBDT` table size.
+* **[Pillow (PIL Fork)](https://python-pillow.org)** — Maintained by **Jeffrey A. Clark (aclark4life)** & contributors; handles pixel-accurate bounding-box trimming (`getbbox`), `LANCZOS` resampling, and `FASTOCTREE` quantization.
+* **[Google Noto Color Emoji](https://github.com)** — Unicode 17.0 & 18.0+ open-source emoji artwork under Apache-2.0 / OFL licenses.
+* **[tuannvbg/unicode-flags-for-windows](https://github.com)** & **[tuannvbg/flag-emoji-for-windows-pro](https://github.com)** — The first two pioneering generations of the `tuannvbg` Open-Source Emoji Ecosystem Trilogy.
+
+### 2. Development Environments & Input Methods (PC & Mobile)
+* **Windows PC:** **Notepad++** (with the `MarkdownViewer++` plugin for rapid code and documentation editing) and **UniKey** (standard Vietnamese input method).
+* **Android Mobile:** **Termux** and **Pydroid 3** (on-device terminal & native Python runtime environments), alongside **Vikey** and **Laban Key** (real-device Honor MagicOS typing and emoji keyboard testing).
+
+### 3. AI Assistant Companions
+* **Google Gemini**, **ByteDance Dola AI**, **Anthropic Claude AI**, **OpenAI ChatGPT**, **xAI Grok**, and **Microsoft Copilot** — Technical collaborators throughout OpenType binary inspection, multi-threaded pipeline optimization, architectural peer review (inspiring our Zero-GID-Bloat `COLR` slot-recycling breakthrough), and cross-platform Windows & Android device testing.
+
+---
+
 ## 🙌 Credits
 * **Concept, Architecture, Real-Device QA & Visual Calibration:** `tuannvbg`
 * **Core Implementation:** Google Gemini
+
