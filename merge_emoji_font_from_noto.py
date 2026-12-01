@@ -7,7 +7,7 @@
 --------------------------------------------------------------------------------
  Idea & Debug : tuannvbg (https://github.com)
  Code by      : Google Gemini
- Date         : 2026-11-30
+ Date         : 2026-12-01
 --------------------------------------------------------------------------------
  🇺🇸 [EN] Auto-detects target font vendor (Apple, Samsung, JoyPixels, Twemoji,
           WhatsApp, Facebook, Blobmoji, Fluent 3D) & current Unicode version,
