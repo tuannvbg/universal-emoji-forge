@@ -143,5 +143,50 @@ git clone https://github.com
 cd universal-emoji-forge
 ```
 
-### Các Tệp Đầu Vào Cần Thiết (Tải sẵn tại mục [Releases](https://github.com/tuannvbg/universal-emoji-forge/releases))
+### Các Tệp Đầu Vào Cần Thiết (Tải sẵn tại mục [Releases](https://github.com/tuannvbg/universal-emoji-forge/releases/tag/v1.0.0-build-sources))
 * **Font gốc của hãng (`.ttc` / `.ttf`):** Các gói font emoji `sbix` do cộng đồng đóng gói (ví dụ: `Noto-3D-192.ttf`, `AppleColorEmoji-HD.ttc`, `oneui.ttc`).
+* **Font nguồn Unicode 18.0+ (cho Tầng 2):** Bản `CBDT` cỡ `109px` của Google Noto 3D (`Noto-3D-Win11-U18.ttf`).
+* **Theme mẫu `.hwt` (cho Tầng 3):** Bất kỳ gói theme font `.hwt` hợp lệ nào của Honor/Huawei có chứa `fonts/DroidSansChinese.ttf` (`template.hwt`).
+
+---
+
+## 🚀 Hướng Dẫn Sử Dụng Nhanh
+
+### 1. Chế Độ Studio Tương Tác (Khuyên Dùng)
+Chạy lệnh không tham số để mở trình hướng dẫn tương tác 4 ngôn ngữ (`English`, `Tiếng Việt`, `中文`, `Русский`):
+
+```bash
+python forge_studio_pro.py
+```
+
+### 2. Chạy Dây Chuyền Dòng Lệnh (CLI 3 Tầng)
+
+```bash
+# Bước 1: Chuyển đổi & phục chế gói .ttc của Apple/Samsung sang chuẩn 109px CBDT
+python sbix2cbdt_universal_pro.py AppleColorEmoji-HD.ttc Apple-3D-Base.ttf --lang vi
+
+# Bước 2: Nâng cấp lên Unicode 17.0 & 18.0+ với may đo quang học & tái chế slot COLR
+python merge_emoji_font_from_noto.py Apple-3D-Base.ttf Noto-3D-Win11-U18.ttf Apple-3D-Win11-U18.ttf --lang vi
+
+# Bước 3: Đóng gói thành theme .hwt không cần root cho Honor / Huawei MagicOS
+python merge_emoji_into_honor_font_pro.py template.hwt Apple-3D-Win11-U18.ttf Apple-3D-Honor-U18.hwt --lang vi
+
+# Bước 4: Chạy kiểm định tự động HarfBuzz shaping & bitmap CBDT
+python forge_studio_pro.py --qa Apple-3D-Honor-U18.hwt --lang vi
+```
+
+---
+
+## 🔬 Tiêu Chuẩn Kiểm Định Tự Động HarfBuzz QA
+
+Lệnh `forge_studio_pro.py --qa <file.ttf|file.hwt>` kiểm chứng **100% tính toàn vẹn nhị phân và định hình chữ** trong `< 0,5 giây`:
+* **`ISO_258_FLAGS`:** Xác nhận toàn bộ **258 quốc kỳ ISO 3166-1** (bao gồm `AC, BV, CP, DG, EA, HM, MF, SJ, TA, UM`) hiển thị đúng 1 ảnh bitmap duy nhất.
+* **`GDEF_Skin_Marks`:** Xác nhận cả 5 tông da (`U+1F3FB..U+1F3FF`) được khóa ở lớp `Mark (3)` để ngăn lỗi tách cụm ký tự trên Android Minikin.
+* **32 Tổ Hợp Khó Nhất (`Emoji 1.0` ➔ `18.0`):** Kiểm tra `♀️♂️⚕️`, `💑`, `💏`, `👩❤️💋👨`, `🛌..🛌🏿`, gia đình ZWJ (`👨‍👩‍👧‍👦`), `🕵️‍♀️`, `🏊‍♂️`, `🏌🏻..🏌🏿`, cặp đôi nắm tay toàn thân (`👭🏻`, `👬🏿`, `👩🏽‍🤝‍👨🏻`), `🤽🏿‍♀️`, `  `, `🧑‍🩰`, `  `, và `  🏿`.
+
+---
+
+## 🙌 Ghi Công
+* **Ý tưởng, Kiến trúc, Kiểm thử thực tế & Cân chỉnh hình ảnh:** `tuannvbg`
+* **Phát triển mã nguồn lõi:** Google Gemini
+
