@@ -31,7 +31,7 @@
 **Studio Phục Chế & Nâng Cấp Thế Hệ Emoji Đa Hãng Toàn Diện Cho Windows 10/11 & Android / Honor MagicOS.**  
 Chuyển đổi các gói font emoji `sbix` `.ttc`/`.ttf` phổ biến do cộng đồng đóng gói (**Google Noto 3D**, **Apple iOS**, **Samsung OneUI**, **JoyPixels**, **WhatsApp**) sang chuẩn `109px` `CBDT/CBLC`, phục hồi các tổ hợp ghép ZWJ bị thiếu cùng trọn bộ **261 lá cờ**, nâng cấp quang học các bộ font cũ lên **Unicode 17.0 & 18.0+**, và đóng gói theme `.hwt` không cần root.
 
-📘 **Nhật ký kỹ thuật chuyên sâu:** [🛠️ Engineering Notes: Thách Thức & Giải Pháp](ENGINEERING_NOTES.md)
+📘 **Nhật ký kỹ thuật chuyên sâu:** [🛠️ Engineering Notes: Thách Thức & Giải Pháp](ENGINEERING_NOTES.vi.md)
 
 </div>
 
