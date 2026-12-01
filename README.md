@@ -44,8 +44,6 @@
 ### 🎨 Full 261 Flags & Unicode 1.0 – 18.0+ Visual Poster (`2382×1324 px`, `323/323 1-Glyph Bitmaps`)
 ![Universal Emoji Forge Poster](assets/noto3d_full_poster.png)
 
-
-
 | 🖥️ Windows 11 Notepad (Emoji 1.0 – 18.0+) | 📱 Honor MagicOS Vikey Keyboard (`.hwt` Rootless) |
 | :---: | :---: |
 | ![Windows 11 Showcase](assets/win11_notepad_u18.png) | ![Mobile Vikey Showcase](assets/mobile_vikey_u18.png) |
@@ -63,6 +61,8 @@
 
 </div>
 
+---
+
 ### ✨ Key Capabilities
 
 1. **Multi-Vendor `sbix` ➔ `CBDT/CBLC` Restoration (`sbix2cbdt_universal_pro.py`):**
@@ -78,7 +78,7 @@
    * Embeds normalized `CBDT/CBLC` bitmaps, `GDEF` mark classes, and `cmap Format 14 (UVS)` directly into `DroidSansChinese.ttf` inside an `.hwt` theme package—ready to apply with **zero root required**.
 4. **Automated HarfBuzz QA Auditor (`forge_studio_pro.py`):**
    * One-command studio orchestrator with a built-in `uharfbuzz` + `CBDT` binary auditor that validates **258 ISO flags**, **`GDEF` skin marks**, and **32 high-risk edge cases (Emoji 1.0 – 18.0)** in `< 0.5s`.
----
+
 
 ## 🏗️ 3-Tier Architecture
 
