@@ -179,7 +179,7 @@ python forge_studio_pro.py --qa Apple-3D-Honor-U18.hwt --lang en
 Running `forge_studio_pro.py --qa <file.ttf|file.hwt>` verifies **100% binary & shaping integrity** in `< 0.5s`:
 * **`ISO_258_FLAGS`:** Verifies all **258 ISO 3166-1 flags** (including `AC, BV, CP, DG, EA, HM, MF, SJ, TA, UM`) resolve to 1 bitmap glyph.
 * **`GDEF_Skin_Marks`:** Verifies all 5 skin-tone modifiers (`U+1F3FB..U+1F3FF`) are locked as `Mark (3)` to prevent Android Minikin run-splitting.
-* **32 Critical Edge Cases (`Emoji 1.0` ➔ `18.0`):** Validates `♀️♂️⚕️`, `💑`, `💏`, `👩❤️💋👨`, `🛌..🛌🏿`, ZWJ families (`👨‍👩‍👧‍👦`), `🕵️‍♀️`, `🏊‍♂️`, `🏌🏻..🏌🏿`, full-body holding-hands (`👭🏻`, `👬🏿`, `👩🏽‍🤝‍👨🏻`), `🤽🏿‍♀️`, `  `, `🧑‍🩰`, `  `, and `  🏿`.
+* **32 Critical Edge Cases (`Emoji 1.0` ➔ `18.0`):** Validates `♀️♂️⚕️`, `💑`, `💏`, `👩‍❤️‍👨`, `🛌..🛌🏿`, ZWJ families (`👨‍👩‍👧‍👦`), `🕵️‍♀️`, `🏊‍♂️`, `🏌🏻..🏌🏿`, full-body holding-hands (`👭🏻`, `👬🏿`, `👩🏽‍🤝‍👨🏻`), `🤽🏿‍♀️`, `  `, `🧑‍🩰`, `  `, and `  🏿`.
 
 ---
 
