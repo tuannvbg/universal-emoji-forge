@@ -27,7 +27,7 @@
 
 **Đọc tài liệu bằng ngôn ngữ khác:**  
 [🇺🇸 English](README.md) | 🇻🇳 **Tiếng Việt** | [🇨🇳 中文](README.zh.md) | [🇷🇺 Русский](README.ru.md)  
-🌐 **Trang Trình Diễn Trực Tuyến:** [tuannvbg.github.io/universal-emoji-forge](https://github.io) | 📘 **Sổ Tay Kỹ Thuật:** [🛠️ Bài Học Kỹ Thuật Chuyên Sâu](ENGINEERING_NOTES.vi.md)
+🌐 **Trang Trình Diễn Trực Tuyến:** [tuannvbg.github.io/universal-emoji-forge](https://tuannvbg.github.io/universal-emoji-forg) | 📘 **Sổ Tay Kỹ Thuật:** [🛠️ Bài Học Kỹ Thuật Chuyên Sâu](ENGINEERING_NOTES.vi.md)
 
 </div>
 
