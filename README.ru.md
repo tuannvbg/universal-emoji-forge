@@ -1,194 +1,221 @@
 <div align="center">
 
 # 🎨 Universal Emoji Forge
-<div align="center">
-  <p>
-    <a href="https://github.com/tuannvbg/universal-emoji-forge/releases">
-      <img src="https://img.shields.io/github/downloads/tuannvbg/universal-emoji-forge/total?label=Downloads&style=flat" alt="Downloads"/>
-    </a>
-    <a href="https://github.com/tuannvbg/universal-emoji-forge/stargazers">
-      <img src="https://img.shields.io/github/stars/tuannvbg/universal-emoji-forge?color=green&label=Stars&style=flat" alt="Stars"/>
-    </a>
-    <a href="https://github.com/tuannvbg/universal-emoji-forge/subscription">
-      <img src="https://img.shields.io/github/watchers/tuannvbg/universal-emoji-forge?color=green&label=Watchers&style=flat" alt="Watchers"/>
-    </a>
-    <a href="https://github.com/tuannvbg/universal-emoji-forge/forks">
-      <img src="https://img.shields.io/github/forks/tuannvbg/universal-emoji-forge?label=Forks&style=flat-square" alt="Forks"/>
-    </a>
+### Кросс-вендорное восстановление эмодзи, апгрейд до Unicode 18.0+ и сборщик мобильных тем
+
+<p>
+  <a href="https://github.com/tuannvbg/universal-emoji-forge/releases">
+    <img src="https://img.shields.io/github/downloads/tuannvbg/universal-emoji-forge/total?label=Downloads&style=flat" alt="Downloads"/>
+  </a>
+  <a href="https://github.com/tuannvbg/universal-emoji-forge/stargazers">
+    <img src="https://img.shields.io/github/stars/tuannvbg/universal-emoji-forge?color=green&label=Stars&style=flat" alt="Stars"/>
+  </a>
+  <a href="https://github.com/tuannvbg/universal-emoji-forge/subscription">
+    <img src="https://img.shields.io/github/watchers/tuannvbg/universal-emoji-forge?color=green&label=Watchers&style=flat" alt="Watchers"/>
+  </a>
+  <a href="https://github.com/tuannvbg/universal-emoji-forge/forks">
+    <img src="https://img.shields.io/github/forks/tuannvbg/universal-emoji-forge?label=Forks&style=flat-square" alt="Forks"/>
+  </a>
 </p>
-</div>
-### Кросс-вендорное восстановление эмодзи, оптический апгрейд до Unicode 18.0+ и сборщик мобильных тем
 
-**🌐 Language / Ngôn ngữ / 语言 / Язык:**  
-[🇺🇸 English](README.md) | [🇻🇳 Tiếng Việt](README.vi.md) | [🇨🇳 中文 (Chinese)](README.zh.md) | 🇷🇺 **Русский (Russian)**
+<p>
+  <a href="https://python.org"><img src="https://shields.io" alt="Python"/></a>
+  <a href="https://microsoft.com"><img src="https://shields.io" alt="OpenType"/></a>
+  <a href="https://unicode.org"><img src="https://shields.io" alt="Unicode"/></a>
+  <a href="https://github.io"><img src="https://shields.io" alt="Website"/></a>
+</p>
 
-[![Python](https://shields.io)](https://python.org)
-[![OpenType](https://shields.io)](https://microsoft.com)
-[![Unicode](https://shields.io)](https://unicode.org)
-[![HarfBuzz QA](https://shields.io)](#)
-[![Platform](https://shields.io)](#)
-
-**Универсальная студия восстановления и межпоколенческого обновления эмодзи для Windows 10/11 и Android / Honor MagicOS.**  
-Преобразует популярные пакеты шрифтов `.ttc`/`.ttf` формата `sbix` из репозиториев GitHub и интернета (**Google Noto 3D**, **Apple iOS**, **Samsung OneUI**, **JoyPixels**, **WhatsApp**) в стандартизированные шрифты `109px` `CBDT/CBLC`, восстанавливает недостающие составные ZWJ-последовательности и все **261 флаг**, оптически обновляет устаревшие шрифты до **Unicode 17.0 и 18.0+** и упаковывает темы без root-прав `.hwt`.
-
-📘 **Инженерные заметки:** [🛠️ Engineering Notes: Технические вызовы и решения](ENGINEERING_NOTES.md)
+**Читать на других языках:**  
+[🇺🇸 English](README.md) | [🇻🇳 Tiếng Việt](README.vi.md) | [🇨🇳 中文](README.zh.md) | 🇷🇺 **Русский**  
+🌐 **Интерактивный сайт:** [tuannvbg.github.io/universal-emoji-forge](https://tuannvbg.github.io/universal-emoji-forg) | 📘 **Инженерное руководство:** [🛠️ Инженерные заметки](ENGINEERING_NOTES.ru.md)
 
 </div>
 
 ---
 
-## 📸 Демонстрация на реальных устройствах и аудит HarfBuzz QA
+## 🌟 Обзор проекта
+
+**Universal Emoji Forge** — это не просто конвертер шрифтов, а полноценная **Студия восстановления и межпоколенческого обновления эмодзи**. Она принимает сторонние `.ttc` / `.ttf` порты эмодзи из сети (такие как **Google Noto 3D**, **Apple iOS**, **Samsung OneUI**, **JoyPixels**, **Twemoji** или **WhatsApp**), восстанавливает недостающие составные лигатуры и флаги, обновляет устаревшие и плотные гибридные шрифты до **Unicode 17.0 и 18.0+** с помощью **Google Noto 3D** при **нулевом приросте GID**, а также собирает готовые к установке пакеты для **Windows 10/11** и **Honor / Huawei MagicOS (`.hwt`)**.
+
+---
+
+## 📸 Демонстрация на реальных устройствах и автоматический аудит HarfBuzz QA
 
 <div align="center">
 
-### 🎨 Полный постер: 261 флаг и Unicode 1.0 – 18.0+ (`2382×1324 px`, `323/323 единых глифа`)
+### 🎨 Полный постер: 261 флаг и Unicode 1.0 – 18.0+ (`2382×1324 px`, `323/323 одноглифовых битмапа`)
 ![Universal Emoji Forge Poster](assets/noto3d_full_poster.png)
-
-</div>
 
 | 🖥️ Блокнот Windows 11 (Emoji 1.0 – 18.0+) | 📱 Клавиатура Vikey в Honor MagicOS (`.hwt` без Root) |
 | :---: | :---: |
 | ![Windows 11 Showcase](assets/win11_notepad_u18.png) | ![Mobile Vikey Showcase](assets/mobile_vikey_u18.png) |
 | *Полноростовые пары Emoji 12.0 и оптически откалиброванные U17/U18* | *Попиксельно выровненные эмодзи Unicode 18.0 на клавиатуре Vikey* |
 
-| 🔬 Аудит QA: Windows 11 (`.ttf`) | 🔬 Аудит QA: Honor MagicOS (`.hwt`) |
+| 🔬 Аудит HarfBuzz QA: Windows 11 (`.ttf`) | 🔬 Аудит HarfBuzz QA: Honor MagicOS (`.hwt`) |
 | :---: | :---: |
 | ![QA Windows 11](assets/terminal_qa_win11.png) | ![QA Honor MagicOS](assets/terminal_qa_honor.png) |
 | *Все 258 флагов ISO + GDEF Mark(3) + 32/32 PASS* | *Все 258 флагов ISO + GDEF Mark(3) + 32/32 PASS* |
 
----
+| 🛡️ Апгрейд без роста GID: Windows 11 Fluent 3D (`COLR + CBDT`) |
+| :---: |
+| ![Fluent 3D U18+ Slot Recycling Proof](assets/terminal_fluent_u18_proof.png) |
+| *Аудит `ttx -l` и `Glyph Budget`: обновление `seguiemj_pc_3d.ttf` (`COLR+CBDT`) до U18.0+ путём переработки `19` внутренних слотов `COLR` (`65 180/65 535` без изменений, свободно `58 273` слота CBDT для U19.0+)* |
 
-## 🌐 Трилогия экосистемы эмодзи `tuannvbg`
-
-**Universal Emoji Forge** — флагман третьего поколения в связанной линейке открытых проектов для работы с эмодзи:
-
-| Поколение | Репозиторий (Repository) | Основная задача и архитектура |
-| :---: | :--- | :--- |
-| **1-е поколение** | **[`tuannvbg/unicode-flags-for-windows`](https://github.com)** | Включение полноцветных флагов в Windows 10/11 и **Noto Color Emoji 18.0 (2D-версия)** (`70+ ★`). |
-| **2-е поколение** | **[`tuannvbg/flag-emoji-for-windows-pro`](https://github.com)** | Гибридный движок **Windows 11 Fluent 3D `COLRv1` + `CBDT`** (`13.59 МБ`), 3 136 ZWJ-последовательностей и 262 флага. |
-| **3-е поколение** | **`tuannvbg/universal-emoji-forge`** *(Этот репо)* | Восстановление `sbix` (**Noto 3D, Apple, Samsung OneUI**), **оптический апгрейд до Unicode 18.0+**, сборка `.hwt` и HarfBuzz QA. |
-
-> **🔗 Сквозной рабочий процесс между репозиториями:** Поскольку векторные шрифты `COLRv1` (Windows 11 Fluent 3D) требуют растеризации через Skia на ПК, вы можете собрать `CBDT`-шрифт в **[`flag-emoji-for-windows-pro`](https://github.com)** и передать его напрямую в **Universal Emoji Forge** (даже на смартфоне в Termux без Skia!) для обновления версии Unicode или упаковки тем `.hwt`.
+</div>
 
 ---
 
-## ✨ Ключевые архитектурные прорывы
+## ✨ Ключевые возможности
 
-1. **Ядро восстановления `sbix` ➔ `109px CBDT/CBLC` (`sbix2cbdt_universal_pro.py`):**
-   * Транслирует проприетарные таблицы состояний Apple `morx` (AAT) в **более 7 300 стандартных лигатур OpenType `GSUB`** и объединяет многотабличные `GSUB` Google Noto, полностью устраняя лишние пробелы после `VS16`.
-   * Динамически синтезирует отсутствующие в статическом `sbix` композиты: **34 семейных портрета ZWJ**, **полноростовые держащиеся за руки пары Emoji 12.0 и 13.1/14.0** (однотонные и двухтоновые), а также **пары с поцелуем и сердцем** (для всех 5 тонов кожи и стандартного жёлтого цвета).
-   * Восполняет все **258 флагов ISO 3166-1 + 3 флага регионов** (всего **261 флаг**), автоматически загружая 10 редких территорий (`AC, BV, CP, DG, EA, HM, MF, SJ, TA, UM`) и текстовые символы (`♀️`, `♂️`, `⚕️`) с отказоустойчивым DoH и изолированным по бренду/версии кэшем.
+1. **Кросс-вендорное восстановление `sbix` ➔ `CBDT/CBLC` (`sbix2cbdt_universal_pro.py`):**
+   * Транслирует проприетарные конечные автоматы Apple `morx` (AAT) в **7 300+ лигатур OpenType `GSUB`** и объединяет разрозненные таблицы поиска в начало `Lookup 0`.
+   * Динамически синтезирует недостающие составные глифы: **34 семейных портрета ZWJ**, **полноростовые пары держащихся за руки Emoji 12.0 и 13.1/14.0**, а также **классические жёлтые и разнотонные пары с поцелуем/сердцем**.
+   * Восполняет все **258 флагов ISO 3166-1** (загружая 10 редких территориальных флагов и текстовые символы `♀️`, `♂️`, `⚕️` с локальным кэшированием).
+   * Ограничивает `BearingY` по типографическому `ascender` (`85% ppem`) для защиты от обрезки сверху в Windows 11 и фиксирует модификаторы тона кожи (`U+1F3FB..U+1F3FF`) как `Mark (class = 3)` в `GDEF`.
 2. **Кросс-вендорный оптический апгрейдер до Unicode 18.0+ (`merge_emoji_font_from_noto.py`):**
-   * Автоматически определяет бренд целевого шрифта (`Samsung OneUI`, `Apple Color Emoji`, `JoyPixels` и др.) и текущий слой версии Unicode Emoji (`13.0` ➔ `18.0+`).
-   * Применяет **индивидуальные профили масштабирования (`VENDOR_SCALE_PROFILES`)** (`Samsung OneUI: 99% масштаб / сдвиг -3px` против `Apple Color Emoji: 95% масштаб / сдвиг -2px`) с ограничением `BearingY` (`max_asc = 85% ppem`), благодаря чему новые глифы U17/U18 попиксельно совпадают с оригиналом без обрезки верхнего края.
+   * Автоматически определяет производителя целевого шрифта (`Samsung OneUI`, `Apple Color Emoji`, `Windows 11 Fluent 3D` и др.) и текущий слой Unicode Emoji (`13.0` ➔ `18.0+`).
+   * Извлекает из **Google Noto 3D** только отсутствующие глифы и ZWJ-связки Unicode 17.0/18.0+, применяя **оптические профили масштабирования для каждого вендора** для попиксельного слияния с оригинальной графикой.
+   * **Переработка слотов `COLR` без увеличения GID:** при обновлении плотных гибридных шрифтов `COLR + CBDT` (таких как Windows 11 `seguiemj_pc_3d.ttf` с `65 180 / 65 535` глифами) динамически перерабатывает неиспользуемые внутренние подкомпоненты `COLR` — добавляя **ноль** новых GID и сохраняя **58 273 свободных слота `CBDT`** для **Unicode 19.0, 20.0+**.
 3. **Сборщик тем `.hwt` для Honor / Huawei MagicOS (`merge_emoji_into_honor_font_pro.py`):**
-   * Встраивает битмапы `109px` `CBDT/CBLC`, синхронизирует `VS16` в **`cmap` Format 14 (UVS)**, удаляет стрелки и тире (`FALLBACK_CHARS`) для сохранения чёткого системного текста и фиксирует все 5 модификаторов тона кожи (`U+1F3FB..U+1F3FF`) как **`Mark (class = 3)`** в `GDEF`, предотвращая разрыв последовательностей движком Android Minikin.
-4. **Автоматический QA-аудитор HarfBuzz и 4K-рендерер превью (`forge_studio_pro.py` & `forge_showcase_grid.py`):**
-   * Встроенный бинарный аудитор `uharfbuzz` + `CBDT` проверяет **258/258 флагов ISO**, **метки тонов кожи в `GDEF`** и **32 критических пограничных случая (Emoji 1.0 – 18.0+)** за `< 0,5 с` в паре с генератором 4K-постеров на базе `HarfBuzz + Skia`.
+   * Встраивает нормализованные битмапы `CBDT/CBLC`, классы меток `GDEF` и таблицу `cmap Format 14 (UVS)` непосредственно в `DroidSansChinese.ttf` внутри пакета темы `.hwt` — готово к установке **без Root-прав**.
+4. **Автоматический аудитор HarfBuzz QA (`forge_studio_pro.py`):**
+   * Единый оркестратор студии со встроенным бинарным аудитором `uharfbuzz` + `CBDT`, проверяющий **258 флагов ISO**, **метки кожи `GDEF`** и **32 сложных пограничных случая (Emoji 1.0 – 18.0)** менее чем за `0,5 с`.
+
 ---
 
 ## 🏗️ Трёхуровневая архитектура
 
 ```text
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│                   forge_studio_pro.py (Оркестратор и QA-аудит)              │
+│                   forge_studio_pro.py (Оркестратор и QA)                    │
 └──────┬───────────────────────────────┬───────────────────────────────┬──────┘
-       │ Уровень 1 (Tier 1)            │ Уровень 2 (Tier 2)            │ Уровень 3 (Tier 3)
+       │ Уровень 1                     │ Уровень 2                     │ Уровень 3
        ▼                               ▼                               ▼
 ┌──────────────────────┐      ┌──────────────────────┐      ┌──────────────────────┐
 │ sbix2cbdt_universal  │      │ merge_emoji_font_    │      │ merge_emoji_into_    │
 │ _pro.py              │      │ from_noto.py         │      │ honor_font_pro.py    │
 ├──────────────────────┤      ├──────────────────────┤      ├──────────────────────┤
-│ • Пакеты .ttc/.ttf   │      │ • Автоопределение    │      │ • Извлечение         │
+│ • Исходные .ttc/ttf  │      │ • Автоопределение ОС │      │ • Извлечение шрифта  │
 │ • morx -> GSUB       │ ───► │ • U13.0 -> U18.0+    │ ───► │   DroidSansChinese   │
-│ • 34 семьи ZWJ       │      │ • Донор Noto 3D      │      │ • GDEF Mark(3) Lock  │
-│ • Полноростовые пары │      │ • Оптическая подгонка│      │ • VS16 Format 14 UVS │
-│ • Все 261 флаг       │      │   под бренд (109px)  │      │ • Сборка .hwt        │
+│ • 34 семьи ZWJ       │      │ • Донор Noto 3D      │      │ • Блок GDEF Mark(3)  │
+│ • Полноростовые пары │      │ • Оптический масштаб │      │ • VS16 Format 14 UVS │
+│ • Все 258 флагов ISO │      │   + ресайклинг COLR  │      │ • Сборка .hwt        │
 └──────────────────────┘      └──────────────────────┘      └──────────────────────┘
            │                             │                             │
            ▼                             ▼                             ▼
   Базовый CBDT (109px)         Windows 10/11 U18+            Honor / Huawei .hwt
 ```
-
 ---
 
 ## 📁 Структура репозитория
 
 ```text
 universal-emoji-forge/
-├── forge_studio_pro.py                  # Трёхуровневый оркестратор и HarfBuzz QA-аудитор
-├── sbix2cbdt_universal_pro.py           # Уровень 1: Конвертер sbix -> 109px CBDT/CBLC и morx->GSUB
-├── merge_emoji_font_from_noto.py        # Уровень 2: Кросс-вендорный апгрейдер Unicode 17.0 и 18.0+
-├── merge_emoji_into_honor_font_pro.py   # Уровень 3: Упаковщик тем .hwt для Honor / Huawei MagicOS
-├── forge_showcase_grid.py               # Генератор 4K-сеток и постеров HarfBuzz + Skia (.ttf и .hwt)
-├── vendor_symbols/apple/                # Базовые офлайн-символы iOS (2640, 2642, 2695)
-├── assets/                              # Скриншоты с реальных устройств, отчёты QA и 4K-постер
-├── ENGINEERING_NOTES.md                 # Инженерные заметки на 4 языках (EN/VI/ZH/RU)
-├── README.md                            # Документация на английском (English)
-├── README.vi.md                         # Документация на вьетнамском (Tiếng Việt)
-├── README.zh.md                         # Документация на китайском (中文说明)
-├── README.ru.md                         # Документация на русском языке
-├── LICENSE                              # Лицензия MIT + Уведомление об авторских правах на шрифты
+├── forge_studio_pro.py                  # Единый трёхуровневый оркестратор студии и аудитор HarfBuzz QA
+├── sbix2cbdt_universal_pro.py           # Уровень 1: Конвертер sbix -> 109px CBDT/CBLC и движок morx->GSUB
+├── merge_emoji_font_from_noto.py        # Уровень 2: Оптический апгрейдер U17/U18+ и ресайклер слотов COLR
+├── merge_emoji_into_honor_font_pro.py   # Уровень 3: Сборщик тем .hwt без Root для Honor / Huawei MagicOS
+├── forge_showcase_grid.py               # Генератор обзорных 4K-постеров (261 флаг + U1.0-U18.0+)
+├── index.html                           # Интерактивный сайт на 4 языках (GitHub Pages)
+├── assets/                              # 4K-постеры, скриншоты с устройств и логи HarfBuzz QA
+├── vendor_symbols/                      # Офлайн-кэш фирменных символов и 10 редких флагов ISO
+├── ENGINEERING_NOTES.md                 # Инженерное руководство — Английский (English)
+├── ENGINEERING_NOTES.vi.md              # Инженерное руководство — Вьетнамский (Tiếng Việt)
+├── ENGINEERING_NOTES.zh.md              # Инженерное руководство — Китайский (中文)
+├── ENGINEERING_NOTES.ru.md              # Инженерное руководство — Русский
+├── README.md                            # Основная документация — Английский (English)
+├── README.vi.md                         # Документация — Вьетнамский (Tiếng Việt)
+├── README.zh.md                         # Документация — Китайский (中文说明)
+├── README.ru.md                         # Документация — Русский
+├── LICENSE                              # Лицензия MIT
 └── .gitignore
 ```
 
 ---
 
-## 🚀 Быстрый старт и использование CLI
+## ⚙️ Установка и подготовка
 
-Все скрипты автоматически определяют платформу (**ПК Windows / Linux** или **Android Termux**) и при первом запуске самостоятельно устанавливают необходимые Python-библиотеки (`fonttools`, `pillow`, `uharfbuzz`, `skia-python`) и оптимизатор изображений `pngquant`.
+Все скрипты автоматически определяют вашу среду (**ПК Windows/Linux** или **Android Termux**) и при первом запуске самостоятельно устанавливают необходимые зависимости Python (`fonttools`, `pillow`, `uharfbuzz`), а также `pngquant`.
 
-### 1. Интерактивный мастер студии (рекомендуется — 4 языка)
+```bash
+git clone https://github.com
+cd universal-emoji-forge
+```
+
+### Необходимые входные файлы (доступны в разделе [Releases](https://github.com/tuannvbg/universal-emoji-forge/releases/tag/v1.0.0-build-sources))
+* **Исходный шрифт вендора (`.ttc` / `.ttf`):** собранные сообществом порты `sbix` (например, `Noto-3D-192.ttf`, `AppleColorEmoji-HD.ttc`, `oneui.ttc`).
+* **Шрифт-донор Unicode 18.0+ (для Уровня 2):** сборка `109px` `CBDT` на базе Google Noto 3D (`Noto-3D-Win11-U18.ttf`).
+* **Базовый шаблон темы `.hwt` (для Уровня 3):** любая корректная тема шрифта Honor/Huawei `.hwt`, содержащая `fonts/DroidSansChinese.ttf` (`template.hwt`).
+
+---
+
+## 🚀 Быстрый старт
+
+### 1. Интерактивный режим студии (рекомендуется)
+Запустите студию без аргументов, чтобы открыть интерактивный мастер на 4 языках (`English`, `Tiếng Việt`, `中文`, `Русский`):
+
 ```bash
 python forge_studio_pro.py
 ```
 
-### 2. Полный трёхуровневый конвейер CLI и QA-аудит
-```bash
-# Шаг 1: Конвертация и восстановление исходного шрифта (.ttc / .ttf) в стандарт 109px CBDT
-python sbix2cbdt_universal_pro.py Noto-3D-192.ttf Noto-3D-Win11-U18.ttf --lang ru
+### 2. Конвейер командной строки (пошаговый запуск 3 уровней)
 
-# Шаг 2: Оптический апгрейд старых шрифтов Apple / Samsung до Unicode 17.0 и 18.0+
+```bash
+# Шаг 1: Конвертация и восстановление Apple/Samsung .ttc в стандартный 109px CBDT
+python sbix2cbdt_universal_pro.py AppleColorEmoji-HD.ttc Apple-3D-Base.ttf --lang ru
+
+# Шаг 2: Апгрейд до Unicode 17.0 и 18.0+ с оптической калибровкой и ресайклингом слотов COLR
 python merge_emoji_font_from_noto.py Apple-3D-Base.ttf Noto-3D-Win11-U18.ttf Apple-3D-Win11-U18.ttf --lang ru
 
-# Шаг 3: Упаковка в тему .hwt без root-прав для Honor / Huawei MagicOS
-python merge_emoji_into_honor_font_pro.py template.hwt Noto-3D-Win11-U18.ttf Noto-3D-Honor-U18.hwt --lang ru
+# Шаг 3: Упаковка в тему .hwt без Root для Honor / Huawei MagicOS
+python merge_emoji_into_honor_font_pro.py template.hwt Apple-3D-Win11-U18.ttf Apple-3D-Honor-U18.hwt --lang ru
 
-# Шаг 4: Автоматический QA-аудит HarfBuzz и битмапов CBDT (для Windows .ttf и .hwt)
-python forge_studio_pro.py --qa Noto-3D-Win11-U18.ttf --lang ru
-python forge_studio_pro.py --qa Noto-3D-Honor-U18.hwt --lang ru
-
-# Шаг 5: Рендеринг 4K PNG-постера (261 флаг + сложные ZWJ + U17/U18+)
-python forge_showcase_grid.py Noto-3D-Win11-U18.ttf assets/noto3d_full_poster.png --tier poster --lang ru
+# Шаг 4: Запуск автоматического аудита HarfBuzz shaping и битмапов CBDT
+python forge_studio_pro.py --qa Apple-3D-Honor-U18.hwt --lang ru
 ```
 
 ---
 
-## 💻 Установка
+## 🔬 Автоматический аудит HarfBuzz QA
+
+Команда `forge_studio_pro.py --qa <file.ttf|file.hwt>` проверяет **100% бинарную и шейпинговую целостность** менее чем за `0,5 с`:
+* **`ISO_258_FLAGS`:** проверяет, что все **258 флагов ISO 3166-1** (включая `AC, BV, CP, DG, EA, HM, MF, SJ, TA, UM`) отображаются как единый растровый глиф.
+* **`GDEF_Skin_Marks`:** проверяет, что все 5 модификаторов тона кожи (`U+1F3FB..U+1F3FF`) зафиксированы как `Mark (3)` для предотвращения разрыва связок в Android Minikin.
+* **32 критических пограничных случая (`Emoji 1.0` ➔ `18.0`):** проверка `♀️♂️⚕️`, `💑`, `💏`, `👩❤️💋👨`, `🛌..🛌🏿`, семей ZWJ (`👨‍👩‍👧‍👦`), `🕵️‍♀️`, `🏊‍♂️`, `🏌🏻..🏌🏿`, полноростовых пар (`👭🏻`, `👬🏿`, `👩🏽‍🤝‍👨🏻`), `🤽🏿‍♀️`, `  `, `🧑‍🩰`, `  ` и `  🏿`.
+
+---
+
+## 💻 Руководство по установке
 
 * **Windows 11 / 10:**  
-  Нажмите правой кнопкой мыши на созданный `.ttf`-файл (`Noto-3D-Win11-U18.ttf`, `Apple-3D-Win11-U18.ttf` или `OneUI-3D-Win11-U18.ttf`) → **Установить для всех пользователей (Install for all users)** (или укажите имя файла в реестре `HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Fonts` для `"Segoe UI Emoji (TrueType)"`) и перезагрузите ПК или браузер.
-* **Honor / Huawei (MagicOS / EMUI — без Root-прав):**  
-  Скопируйте созданный `.hwt`-файл (`Noto-3D-Honor-U18.hwt`) в папку `Внутренняя память/Honor/Themes/` (или `Huawei/Themes/`), откройте приложение **Темы** → **Я** → **Темы** и нажмите **Применить**.
+  Нажмите правой кнопкой мыши на созданный файл `.ttf` (`Noto-3D-Win11-U18.ttf`, `Apple-3D-Win11-U18.ttf` или `OneUI-3D-Win11-U18.ttf`) → выберите **Установить для всех пользователей** (или укажите имя нового файла шрифта для параметра `"Segoe UI Emoji (TrueType)"` в ветке реестра `HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Fonts`), затем перезагрузите ПК или браузер.
+* **Honor / Huawei (MagicOS / EMUI — без Root):**  
+  Скопируйте созданный файл темы `.hwt` (`Noto-3D-Honor-U18.hwt`) в папку `Внутренняя память/Honor/Themes/` (или `Huawei/Themes/`), откройте стандартное приложение **Темы** → **Я** → **Темы** и нажмите **Применить**.
 
 ---
 
 ## 🙏 Благодарности и используемые инструменты
 
-Этот проект стал возможен благодаря следующим библиотекам с открытым исходным кодом, средам разработки, методам ввода и ИИ-ассистентам:
+Реализация этого проекта стала возможной благодаря следующим библиотекам с открытым исходным кодом, средам разработки, клавиатурам и ИИ-ассистентам:
 
-### 1. Основные библиотеки и открытые проекты
-* **[FontTools](https://github.com)** — создан **Юстом ван Россумом (Just van Rossum)**, поддерживается **Бехдадом Эсфахбодом (Behdad Esfahbod)** и командой **Google Fonts**; используется для бинарной работы с таблицами OpenType/TrueType (`sbix`, `morx`, `CBDT`, `CBLC`, `GSUB`, `GDEF`, `cmap`).
-* **[HarfBuzz](https://github.io) & [uHarfBuzz](https://github.com)** — создан **Бехдадом Эсфахбодом**; движок шейпинга текста OpenType для зондирования `morx`, автоматического QA-аудита и рендеринга превью.
-* **[Skia](https://skia.org) & [skia-python](https://github.com)** — 2D-графический движок от **Google** (Python-биндинги от **Коты Ямагути**); используется для генерации PNG-сеток и постеров высокого разрешения.
-* **[pngquant](https://pngquant.org)** — создан **Корнелем Лесиньским (PorneL)**; компрессор PNG, значительно уменьшающий размер таблицы `CBDT` при сохранении прозрачности.
-* **[Pillow (PIL Fork)](https://python-pillow.org)** — поддерживается **Джеффри Кларком (aclark4life)** и сообществом; используется для попиксельной обрезки границ (`getbbox`), ресемплинга `LANCZOS` и квантования `FASTOCTREE`.
-* **[Google Noto Color Emoji](https://github.com)** — открытая графика Unicode 17.0 и 18.0+ под лицензией Apache-2.0 / OFL.
-* **[tuannvbg/unicode-flags-for-windows](https://github.com)** и **[tuannvbg/flag-emoji-for-windows-pro](https://github.com)** — предыдущие поколения в трилогии открытых проектов `tuannvbg`.
+### 1. Основные библиотеки с открытым исходным кодом и связанные проекты
+* **[FontTools](https://github.com/FontTools)** — создан **Юстом ван Россумом (Just van Rossum)** и поддерживается **Бехдадом Эсфахбодом (Behdad Esfahbod)** и командой **Google Fonts**; обеспечивает низкоуровневую работу с бинарными таблицами OpenType/TrueType (`sbix`, `morx`, `CBDT`, `CBLC`, `GSUB`, `GDEF`, `cmap`).
+* **[HarfBuzz](https://github.com/harfbuzz) & [https://github.com/harfbuzz/uharfbuzz)** — создан **Бехдадом Эсфахбодом**; движок шейпинга OpenType, используемый для извлечения правил `morx`, автоматического QA-аудита и предпросмотра.
+* **[Skia](https://skia.org) & [skia-python](https://github.com/skia-python)** — 2D-графический движок **Google** с открытым исходным кодом (Python-биндинги от **Коты Ямагути**); применяется для рендеринга PNG-сеток высокого разрешения и обзорных 4K-постеров.
+* **[pngquant](https://pngquant.org)** — разработан **Корнелем Лесиньским (PorneL)**; компрессор PNG с сохранением полного альфа-канала прозрачности для существенного уменьшения размера таблицы `CBDT`.
+* **[Pillow (PIL Fork)](https://python-pillow.org)** — поддерживается **Джеффри А. Кларком (aclark4life)** и сообществом; отвечает за попиксельную обрезку границ (`getbbox`), ресемплинг `LANCZOS` и квантование `FASTOCTREE`.
+* **[Google Noto Color Emoji](https://github.com/googlefonts/noto-emoji))** — открытая графика эмодзи Unicode 17.0 и 18.0+ под лицензиями Apache-2.0 / OFL.
+* **[tuannvbg/unicode-flags-for-windows](https://github.com/tuannvbg/unicode-flags-for-windows)** и **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)** — первые два поколения трилогии открытой экосистемы эмодзи `tuannvbg`.
 
-### 2. Среды разработки и клавиатуры (ПК и мобильные устройства)
-* **ПК Windows:** **Notepad++** (с плагином `MarkdownViewer++` для быстрого редактирования кода и документации) и **UniKey** (стандартный метод ввода вьетнамского языка).
-* **Мобильный Android:** **Termux** и **Pydroid 3** (терминал и среда выполнения Python на смартфоне), а также **Vikey** и **Laban Key** (ввод текста и тестирование клавиатуры эмодзи на Honor MagicOS).
+### 2. Среды разработки и методы ввода (ПК и мобильные устройства)
+* **ПК Windows:** **Notepad++** (с плагином `MarkdownViewer++` для быстрого редактирования кода и документации) и **UniKey** (стандартный вьетнамский метод ввода).
+* **Мобильный Android:** **Termux** и **Pydroid 3** (терминал и нативная среда выполнения Python на смартфоне), а также **Vikey** и **Laban Key** (тестирование ввода и эмодзи-клавиатуры на реальных устройствах Honor MagicOS).
 
-### 3. ИИ-ассистенты
-* **Google Gemini**, **xAI Grok**, **OpenAI ChatGPT**, **ByteDance Dola AI** и **Microsoft Copilot** — надёжные помощники при анализе бинарных структур OpenType, оптимизации многопоточных конвейеров и кроссплатформенном тестировании на Windows и Android.
+### 3. ИИ-ассистенты и партнёры
+* **Google Gemini**, **ByteDance Dola AI**, **Anthropic Claude AI**, **OpenAI ChatGPT**, **xAI Grok** и **Microsoft Copilot** — технические партнёры на всех этапах анализа бинарных таблиц OpenType, оптимизации многопоточного конвейера, архитектурного ревью (вдохновившего прорывную технологию переработки слотов `COLR` без роста GID) и тестирования на реальных устройствах Windows и Android.
+
+---
+
+## 🙌 Авторы
+* **Идея, архитектура, тестирование на устройствах и визуальная калибровка:** `tuannvbg`
+* **Основная программная реализация:** Google Gemini
